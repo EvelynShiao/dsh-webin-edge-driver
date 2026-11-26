@@ -1,0 +1,16 @@
+dsh-webin-edge-driver
+Copyright (c) 2026 EvelynShiao（本仓库的修改与新增部分）
+
+许可证
+------
+本仓库的整体发布许可证为 Mozilla Public License 2.0（见 LICENSE）。
+注：原 package.json 的 license 字段曾标为 Apache-2.0，与 LICENSE 文件（MIT）不一致；本仓库以 LICENSE 文件为准。
+
+上游许可
+--------
+本仓库版权人标注为 dsh-webin-edge-driver contributors。
+原许可证全文保留在 LICENSE-UPSTREAM，其版权与许可声明不得移除。
+
+说明：MPL-2.0 是文件级弱著佐权。上游文件保留其原有许可证与版权声明；
+本仓库中由 EvelynShiao 修改或新增的文件，按 MPL-2.0 发布。分发本仓库或
+其衍生作品时，请一并保留 LICENSE、LICENSE-UPSTREAM 与本 NOTICE。

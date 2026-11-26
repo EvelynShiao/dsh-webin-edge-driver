@@ -29,7 +29,7 @@
     "test:safety": "node scripts/verify-package.mjs && node scripts/test-slot-names.mjs && node scripts/render-smoke.mjs && node scripts/test-login-cookie-probe.mjs && node scripts/test-login-button.mjs && node scripts/test-launch-backoff.mjs && node scripts/test-account-fallback.mjs && TEST_COOKIE_ROWS=1000 node scripts/test-host-isolation.mjs",
     "test:overlay": "node scripts/test-mobile-overlay.mjs"
   },
-  "license": "Apache-2.0",
+  "license": "MPL-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/EvelynShiao/dsh-webin-edge-driver.git"
